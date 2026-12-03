@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-US" dir="ltr">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Organization Operating Status</title>
@@ -72,7 +72,7 @@
   .legend li { border-radius: 6px; padding: 8px 10px; font-size: 13px; }
   .legend li b { display: block; font-size: 14px; }
 
-  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
   .card {
     background: var(--surface);
     border: 1px solid var(--line);
@@ -102,6 +102,8 @@
   .card.at-5 { border-inline-start-color: var(--lvl5); }
 
   .card p { margin-block: 0 8px; }
+  .card ul.impact { margin-block: 0 8px; padding-inline-start: 20px; }
+  .card ul.impact li { margin-block-end: 6px; }
   .meta { font-size: 12.5px; color: var(--muted); margin-block-start: 10px; }
 
   table.watch { width: 100%; border-collapse: collapse; margin-block-start: 6px; font-size: 14px; }
@@ -140,8 +142,8 @@
     <p class="org">International Republican Institute</p>
     <h1>Organization Operating Status</h1>
     <div class="published">
-      <span>Published: <strong><time datetime="2026-11-20T06:29-05:00">Friday, November 20, 2026 · 6:29 AM ET</time></strong></span>
-      <span>Next scheduled update: <strong>Monday, November 23, 2026 · 8:00 AM ET</strong></span>
+      <span>Published: <strong><time datetime="2026-12-02T13:05-05:00">Wednesday, December 2, 2026 · 1:05 PM ET</time></strong></span>
+      <span>Updates: <strong>On request</strong></span>
       <span>Issued by: <strong>IT &amp; Global Operations</strong></span>
     </div>
   </div>
@@ -152,25 +154,45 @@
   <section class="legend" aria-labelledby="legend-title">
     <h2 id="legend-title">Status scale</h2>
     <ol>
-      <li class="l1"><b>1 · Normal</b>No known issues. Business as usual.</li>
-      <li class="l2"><b>2 · Guarded</b>Minor issues or general risk. Stay aware.</li>
+      <li class="l1"><b>1 · Low</b>No known issues. Business as usual.</li>
+      <li class="l2"><b>2 · Medium</b>Minor issues or general risk. Stay aware.</li>
       <li class="l3"><b>3 · Elevated</b>Specific risk identified. Some precautions apply.</li>
       <li class="l4"><b>4 · High</b>Active disruption likely or underway. Follow guidance.</li>
-      <li class="l5"><b>5 · Severe</b>Critical impact. Emergency procedures in effect.</li>
+      <li class="l5"><b>5 · Very High</b>Critical impact. Emergency procedures in effect.</li>
     </ol>
-    <p class="map">Global Risk Matrix ratings map to this scale as: Low → Normal · Medium → Guarded · Elevated → Elevated · High → High · Very High → Severe.</p>
+    <p class="map">These levels match the IRI Global Risk Matrix rating scale.</p>
   </section>
 
   <div class="grid">
+
+    <!-- DIGITAL SECURITY -->
+    <section class="card at-3" aria-labelledby="dig-title">
+      <header>
+        <h2 id="dig-title">Digital Security</h2>
+        <span class="badge l3">Elevated</span>
+      </header>
+      <ol class="scale" aria-label="Digital Security level: 3 of 5, Elevated">
+        <li class="l1">Low</li><li class="l2">Medium</li><li class="l3 active">Elevated</li><li class="l4">High</li><li class="l5">Very High</li>
+      </ol>
+      <p>IT is responding to ongoing attempts to access IRI systems, particularly the <strong>JAMIS accounting system</strong>. Protective measures are in place, and more may be added without notice.</p>
+      <p><strong>What this means for you:</strong></p>
+      <ul class="impact">
+        <li><strong>JAMIS access is restricted.</strong> Connect from the IRI HQ office network or through the IRI VPN. Connections from anywhere else will be blocked.</li>
+        <li><strong>Expect brief connectivity disruptions.</strong> As protections are adjusted, JAMIS and other systems may be slow or briefly unavailable. Reconnect to the VPN and try again before contacting the Service Desk.</li>
+        <li><strong>Watch for phishing.</strong> Verify unexpected requests for credentials, MFA approvals, payments or file shares. Report suspicious messages with the <em>Report</em> button in Outlook.</li>
+      </ul>
+      <p class="meta">Owner: IT Security · Last reviewed Nov 23, 2026</p>
+      <div class="sources"><b>Sources</b><ul><li><a href="https://www.cisa.gov/news-events/cybersecurity-advisories">CISA cybersecurity advisories</a></li><li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA Known Exploited Vulnerabilities</a></li><li><a href="https://www.ngoisac.org">NGO-ISAC</a></li><li><a href="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/">Microsoft Threat Intelligence</a></li><li><a href="https://admin.microsoft.com/Adminportal/Home#/servicehealth">Microsoft 365 Service Health (admin)</a></li><li><a href="https://netblocks.org">NetBlocks (internet disruptions)</a></li></ul></div>
+    </section>
 
     <!-- PHYSICAL SECURITY -->
     <section class="card at-1" aria-labelledby="phys-title">
       <header>
         <h2 id="phys-title">Physical Security</h2>
-        <span class="badge l1">Normal</span>
+        <span class="badge l1">Low</span>
       </header>
-      <ol class="scale" aria-label="Physical Security level: 1 of 5, Normal">
-        <li class="l1 active">Normal</li><li class="l2">Guarded</li><li class="l3">Elevated</li><li class="l4">High</li><li class="l5">Severe</li>
+      <ol class="scale" aria-label="Physical Security level: 1 of 5, Low">
+        <li class="l1 active">Low</li><li class="l2">Medium</li><li class="l3">Elevated</li><li class="l4">High</li><li class="l5">Very High</li>
       </ol>
       <p>No credible threats to IRI facilities or personnel at this time. Building access controls, badge readers and visitor screening are operating normally.</p>
       <p>Reminder: wear your badge at all times and escort all visitors.</p>
@@ -178,33 +200,17 @@
       <div class="sources"><b>Sources</b><ul><li><a href="https://www.dhs.gov/national-terrorism-advisory-system">DHS National Terrorism Advisory System</a></li><li><a href="https://www.osac.gov">OSAC (Overseas Security Advisory Council)</a></li><li><a href="https://mpdc.dc.gov">DC Metropolitan Police Department</a></li><li><a href="https://hsema.dc.gov/page/alertdc-stay-informed-stay-safe">AlertDC emergency alerts</a></li></ul></div>
     </section>
 
-    <!-- DIGITAL SECURITY -->
-    <section class="card at-2" aria-labelledby="dig-title">
-      <header>
-        <h2 id="dig-title">Digital Security</h2>
-        <span class="badge l2">Guarded</span>
-      </header>
-      <ol class="scale" aria-label="Digital Security level: 2 of 5, Guarded">
-        <li class="l1">Normal</li><li class="l2 active">Guarded</li><li class="l3">Elevated</li><li class="l4">High</li><li class="l5">Severe</li>
-      </ol>
-      <p>Systems are operating normally. We are seeing increased phishing attempts targeting the nonprofit and democracy-assistance sector ahead of the holiday period.</p>
-      <p>Verify unexpected requests for credentials, payments or file shares, and report suspicious messages with the <em>Report</em> button in Outlook.</p>
-      <p class="meta">Owner: IT Security · Last reviewed Nov 20, 2026</p>
-      <div class="sources"><b>Sources</b><ul><li><a href="https://www.cisa.gov/news-events/cybersecurity-advisories">CISA cybersecurity advisories</a></li><li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA Known Exploited Vulnerabilities</a></li><li><a href="https://www.ngoisac.org">NGO-ISAC</a></li><li><a href="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/">Microsoft Threat Intelligence</a></li><li><a href="https://admin.microsoft.com/Adminportal/Home#/servicehealth">Microsoft 365 Service Health (admin)</a></li><li><a href="https://netblocks.org">NetBlocks (internet disruptions)</a></li></ul></div>
-    </section>
-
     <!-- HQ OFFICE -->
     <section class="card at-1" aria-labelledby="hq-title">
       <header>
         <h2 id="hq-title">HQ Office Operating Status</h2>
-        <span class="badge l1">Normal</span>
+        <span class="badge l1">Low</span>
       </header>
-      <ol class="scale" aria-label="HQ Office level: 1 of 5, Normal">
-        <li class="l1 active">Normal</li><li class="l2">Guarded</li><li class="l3">Elevated</li><li class="l4">High</li><li class="l5">Severe</li>
+      <ol class="scale" aria-label="HQ Office level: 1 of 5, Low">
+        <li class="l1 active">Low</li><li class="l2">Medium</li><li class="l3">Elevated</li><li class="l4">High</li><li class="l5">Very High</li>
       </ol>
-      <p>The Washington, DC headquarters is <strong>open</strong> on its regular schedule. No weather, transit or federal closure impacts reported.</p>
-      <p>Note: the office will follow the Thanksgiving holiday schedule on Nov 26–27.</p>
-      <p class="meta">Owner: Global Operations · Last reviewed Nov 20, 2026</p>
+      <p>The Washington, DC headquarters is <strong>open</strong> on its regular schedule. No weather, transit or federal closure impacts reported. OPM lists Washington, DC area federal agencies as <strong>Open</strong> (posted Dec 1, 2026).</p>
+      <p class="meta">Owner: Global Operations · Last reviewed Dec 2, 2026</p>
       <div class="sources"><b>Sources</b><ul><li><a href="https://www.opm.gov/status">OPM Washington, DC operating status</a></li><li><a href="https://hsema.dc.gov/page/alertdc-stay-informed-stay-safe">AlertDC emergency alerts</a></li><li><a href="https://www.weather.gov/lwx/">National Weather Service – Baltimore/Washington</a></li><li><a href="https://www.wmata.com">WMATA Metro service alerts</a></li></ul></div>
     </section>
 
@@ -212,14 +218,14 @@
     <section class="card at-2" aria-labelledby="glob-title">
       <header>
         <h2 id="glob-title">Global Areas of Awareness</h2>
-        <span class="badge l2">Guarded</span>
+        <span class="badge l2">Medium</span>
       </header>
-      <ol class="scale" aria-label="Global Awareness level: 2 of 5, Guarded">
-        <li class="l1">Normal</li><li class="l2 active">Guarded</li><li class="l3">Elevated</li><li class="l4">High</li><li class="l5">Severe</li>
+      <ol class="scale" aria-label="Global Awareness level: 2 of 5, Medium">
+        <li class="l1">Low</li><li class="l2 active">Medium</li><li class="l3">Elevated</li><li class="l4">High</li><li class="l5">Very High</li>
       </ol>
       <p>No country in the IRI Global Risk Matrix has had its risk rating raised in the last 90 days. The two most recent changes were reductions (see below). Countries already rated Very High stay under their existing travel and security requirements.</p>
       <p>Check the <a href="https://iriglobal.sharepoint.com/sites/SafetyandSecurity/Lists/Global%20Risk%20Matrix/GRM%20by%20Region.aspx">Global Risk Matrix</a> and talk to your regional security contact before you travel.</p>
-      <p class="meta">Owner: Global Security · Source: Global Risk Matrix, read Nov 20, 2026</p>
+      <p class="meta">Owner: Global Security · Source: Global Risk Matrix, read Dec 2, 2026</p>
       <div class="sources"><b>Sources</b><ul><li><a href="https://iriglobal.sharepoint.com/sites/SafetyandSecurity/Lists/Global%20Risk%20Matrix/GRM%20by%20Region.aspx">IRI Global Risk Matrix (internal)</a></li><li><a href="https://www.osac.gov">OSAC (Overseas Security Advisory Council)</a></li><li><a href="https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html">State Department Travel Advisories</a></li><li><a href="https://step.state.gov">STEP – Smart Traveler Enrollment</a></li><li><a href="https://acleddata.com">ACLED – conflict &amp; protest data</a></li><li><a href="https://www.electionguide.org">IFES ElectionGuide</a></li><li><a href="https://www.crisisgroup.org/crisiswatch">Crisis Group CrisisWatch</a></li><li><a href="https://reliefweb.int">ReliefWeb</a></li><li><a href="https://www.gdacs.org">GDACS disaster alerts</a></li><li><a href="https://radar.cloudflare.com">Cloudflare Radar</a></li><li><a href="https://ioda.inetintel.cc.gatech.edu">IODA internet outages</a></li><li><a href="https://www.accessnow.org/campaign/keepiton/">Access Now #KeepItOn</a></li></ul></div>
     </section>
 
@@ -253,7 +259,7 @@
           </tr>
         </tbody>
       </table>
-      <p class="meta">Source: <a href="https://iriglobal.sharepoint.com/sites/SafetyandSecurity/Lists/Global%20Risk%20Matrix/GRM%20by%20Region.aspx">IRI Global Risk Matrix</a> version history, read Nov 20, 2026.</p>
+      <p class="meta">Source: <a href="https://iriglobal.sharepoint.com/sites/SafetyandSecurity/Lists/Global%20Risk%20Matrix/GRM%20by%20Region.aspx">IRI Global Risk Matrix</a> version history, read Dec 2, 2026.</p>
     </section>
 
   </div>
